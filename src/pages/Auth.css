@@ -1,0 +1,9 @@
+.login_form{
+    background-color: #FFF;
+    display: flex;
+}
+
+.img_login img{
+    width: 90%;
+}
+

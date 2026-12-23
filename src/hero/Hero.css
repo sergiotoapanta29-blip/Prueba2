@@ -1,0 +1,50 @@
+.principal{
+    background-color: #08060d;
+    padding: 30px;
+}
+
+.contenido__principal{
+    margin: 30px;
+}
+
+.contenido__principal h2{
+    font-size: 50px;
+    color: var(--bg);
+}
+
+.contenido__principal p{
+    font-size: 15px;
+    padding: 20px;
+}
+
+.hero__img{
+    display: none;
+}
+
+.login a{
+    color: #fff;
+}
+
+.login {
+    background-color: blue;
+    border-radius: 20px;
+    padding: 10px 20px;
+}
+
+@media(width >= 768px){
+    .principal{
+        display: flex;
+        justify-content: center;
+    }
+    .contenido__principal,
+    .avatar__img{
+        width: 50%;
+        height: 300px;
+    }
+    .hero__img{
+        display: block;
+    }
+    .avatar__img{
+        width: 100%;
+    }
+}

@@ -1,0 +1,28 @@
+.footer{
+    background-color: #08060d;
+    margin-top: 20px;
+    min-height: 30vh;
+}
+
+.redes__sociales{
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.redes{
+    margin-top: 30px;
+}
+
+.redes a{
+    color: var(--text);
+}
+
+@media(width >= 768px){
+    .redes{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,39 @@
+.header{
+    background-color: #08060d;
+}
+
+.navbar__logo{
+    color: #fff;
+    font-family: var(--heading);
+}
+
+a{
+    text-decoration: none;
+}
+
+li{
+    list-style: none;
+}
+
+.navbar__menu{
+    display: flex;
+    gap: 30px;
+    margin: 20px;
+}
+
+.navbar__menu a{
+    color: var(--text);
+}
+
+@media(width >= 768px){
+    .header{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .navbar__logo,
+    .navbar__menu{
+        padding: 20px;
+        margin-left: 10px;
+    }
+}
